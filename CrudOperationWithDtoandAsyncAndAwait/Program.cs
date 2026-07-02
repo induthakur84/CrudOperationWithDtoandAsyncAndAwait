@@ -1,4 +1,6 @@
 using CrudOperationWithDtoandAsyncAndAwait;
+using CrudOperationWithDtoandAsyncAndAwait.Services;
+using CrudOperationWithDtoandAsyncAndAwait.Services.IServices;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -11,7 +13,7 @@ options.UseSqlServer(builder.Configuration.GetConnectionString("DbConnection")))
 
 
 
-
+builder.Services.AddScoped<IProductService, ProductService>();
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle

@@ -3,6 +3,9 @@ using System.Collections;
 
 namespace CrudOperationWithDtoandAsyncAndAwait.Services.IServices
 {
+    // [AddScoped]
+    //[AddTransient]
+    //[AddSingleton]    
     public interface IProductService
     {
          Task<IEnumerable<ProductGetDto>> GetAll();
